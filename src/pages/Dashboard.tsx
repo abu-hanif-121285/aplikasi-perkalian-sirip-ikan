@@ -125,7 +125,7 @@ export default function Dashboard({
           >
             <span className="board-eyebrow">SATU KISI, BANYAK KEMUDAHAN</span>
             <span className="board-equation">
-              56 <span>&times;</span> 35 <span>=</span> <strong>1.960</strong>
+              56 <span>×</span> 35 <span>=</span> <strong>1.960</strong>
             </span>
             <Lattice a={56} b={35} compact />
             <span className="board-footer">
@@ -177,7 +177,7 @@ export default function Dashboard({
               >
                 <div className="adventure-art">
                   <span className="art-orbit" />
-                  <img src={`/images/${feature.page}.webp`} alt="" />
+                  <img src={`./image/${feature.page}.webp`} alt="" />
                   <span className="card-go">
                     <ArrowRight size={18} />
                   </span>
