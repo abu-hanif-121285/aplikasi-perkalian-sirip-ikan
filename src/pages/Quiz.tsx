@@ -81,7 +81,7 @@ export default function Quiz({
       {!started ? (
         <section className="quiz-intro">
           <div className="quiz-intro-art">
-            <img src="/images/kuis.webp" alt="Papan kuis dengan pensil" />
+            <img src="./images/kuis.webp" alt="Papan kuis dengan pensil" />
             <span className="intro-spark spark-a">
               <Sparkles size={26} />
             </span>
