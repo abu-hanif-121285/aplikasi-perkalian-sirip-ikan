@@ -177,7 +177,7 @@ export default function Dashboard({
               >
                 <div className="adventure-art">
                   <span className="art-orbit" />
-                  <img src={`./image/${feature.page}.webp`} alt="" />
+                  <img src={`./images/${feature.page}.webp`} alt="" />
                   <span className="card-go">
                     <ArrowRight size={18} />
                   </span>
